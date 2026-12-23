@@ -1,0 +1,3 @@
+Student ID: {YOURROLLNUMBER}
+Full Name: Your full name
+Status: Active
